@@ -1,0 +1,32 @@
+/* basic css for flex box only */
+
+.input-root{
+    width:100%;
+    display:flex;
+    background-color:pink;
+    justify-content:space-between;
+
+}
+.code-inp-card{
+    margin:10px;
+    border:1px solid blue;
+    display:flex;
+    flex-flow:column;
+    background-color:yellow ;
+
+}
+
+/* .html-textbox, .css-textbox , .javascript-textbox{
+    text-align:center;
+} */
+
+
+label
+{
+    /* text-align:center; */
+} 
+
+/* .op-iframe
+{
+    width:900px;
+} */
